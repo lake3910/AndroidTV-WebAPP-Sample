@@ -10,7 +10,7 @@ import systems.kiznaiver.webappp.R;
 
 public class MainActivity extends Activity {
 
-    public static final String EXTRA_URL = "<Change me>";
+    public static final String EXTRA_URL = "https://gazes.top/";
     WebView myWebview;
 
     @Override
